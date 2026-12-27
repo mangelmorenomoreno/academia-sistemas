@@ -13,6 +13,7 @@ cd /d "%~dp0trabajo\001"
 echo.
 echo ACADEMIA SISTEMAS -- Curso CMD
 echo Usa VERIFICAR 001 para comprobar la primera actividad.
-echo Para cambiar de actividad, usa la ruta indicada en la pagina.
+echo Escribe IR 003 para abrir la actividad 003.
+echo IR y VERIFICAR son ayudas del curso, no comandos propios de Windows.
 echo.
 cmd.exe /k

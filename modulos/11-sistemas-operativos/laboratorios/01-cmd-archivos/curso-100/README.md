@@ -10,11 +10,14 @@ Curso autocontenido en Windows 10/11. Aprende un comando por vez y luego combina
 
 1. Descarga el ZIP y extrae todo su contenido.
 2. Ejecuta **INICIAR.bat** desde la carpeta descomprimida. Se abrirán la página del curso sin Internet y CMD en la primera actividad; los datos se preparan una sola vez.
-3. Abre la actividad que quieras realizar. Copia su ruta de trabajo desde la página. Los ejemplos ilustran los comandos con datos independientes, sin resolver el reto.
-4. Al finalizar, ejecuta **VERIFICAR 001** (o el número correspondiente) desde esa consola. Para evaluar las 100 actividades, ejecuta **VERIFICAR**.
-5. Importa `progreso.json` en la página para actualizar el avance visual. El navegador no lee automáticamente tus archivos locales; requiere que selecciones el informe.
+3. En CMD escribe **IR 003** para abrir la actividad 003 (o cambia el número al que quieras hacer). IR es una ayuda propia del curso y únicamente cambia a la carpeta de trabajo. No necesitas copiar rutas largas.
+4. Lee los ejemplos antes de resolver el reto: cada uno muestra la situación inicial, el comando, lo que hace y el resultado que obtendrías; las opciones adicionales están desplegables. Los ejemplos usan archivos distintos y no resuelven la actividad.
+5. Al finalizar, ejecuta **VERIFICAR 001** (o el número correspondiente) desde esa consola. Para evaluar las 100 actividades, ejecuta **VERIFICAR**.
+6. Importa `progreso.json` en la página para actualizar el avance visual. El navegador no lee automáticamente tus archivos locales; requiere que selecciones el informe.
 
-Si abriste CMD por tu cuenta, puedes usar la ruta completa de VERIFICAR.bat en lugar del comando abreviado. No se requiere administrador, Git, Internet ni software extra; las herramientas de evaluación usan Windows PowerShell incorporado.
+IR y VERIFICAR son ayudas propias de este curso. Si abriste CMD por tu cuenta, vuelve a abrir INICIAR.bat para que estén disponibles.
+
+**Actualización de la edición anterior:** descomprime el nuevo paquete sobre la carpeta del curso existente y reemplaza sus archivos de programa. No borres ni reemplaces `trabajo` ni `progreso.json`. Los 100 ejercicios y sus criterios de evaluación permanecen iguales. No se requiere administrador, Git, Internet ni software extra; las herramientas de evaluación usan Windows PowerShell incorporado.
 
 ## Ruta de aprendizaje
 
