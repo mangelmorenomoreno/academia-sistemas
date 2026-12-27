@@ -61,26 +61,67 @@
 .combine-explain{font-size:14px;color:#374e61;margin:10px 0;line-height:1.55}
 .combine-section .result-box{background:white}
 @media(max-width:700px){.combine-section{padding:13px}.combine-section h3{font-size:22px}.combine-section h4{font-size:17px}.combine-steps li{padding:9px;grid-template-columns:25px minmax(0,1fr);gap:7px}.combine-steps code,.combine-mode{font-size:12px}}
+
+/* Mini explorer: concrete example files are rendered before and after, never mixed with the challenge. */
+.scene-view{margin:12px 0 16px;border:1px solid #d7e3eb;border-radius:11px;overflow:hidden;background:white;text-align:left}
+.scene-view.after{margin-top:12px;border-color:#c4e1d5}
+.scene-header{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:10px 13px;background:#f0f5f9;border-bottom:1px solid #dce6ed;color:#263f53;font-size:12px;font-weight:750}
+.scene-view.after .scene-header{background:#eaf7ef;border-bottom-color:#cfe8d8;color:#216249}
+.scene-header span:last-child{color:#64788a;font-size:11px;font-weight:600}
+.scene-view.after .scene-header span:last-child{color:#34745a}
+.scene-body{padding:12px 13px}
+.scene-root{display:flex;align-items:center;gap:8px;font-size:13px;font-weight:750;color:#354d61;overflow-wrap:anywhere;margin-bottom:5px}
+.scene-icon{width:17px;height:19px;flex:none;position:relative;display:inline-block;vertical-align:middle}
+.scene-icon.folder{width:19px;height:14px;background:#f4c86b;border:1px solid #c89b45;border-radius:2px;margin:3px 0}
+.scene-icon.folder:before{content:"";position:absolute;top:-5px;left:1px;width:9px;height:5px;background:#e3b65d;border:1px solid #c89b45;border-bottom:0;border-radius:3px 2px 0 0}
+.scene-icon.file,.scene-icon.image,.scene-icon.archive{width:15px;height:19px;border:1px solid #8fa9ba;border-radius:2px;background:#edf4f9}
+.scene-icon.file:after,.scene-icon.image:after,.scene-icon.archive:after{content:"";position:absolute;left:3px;top:6px;width:7px;height:1px;background:#8ea8b7;box-shadow:0 4px 0 #8ea8b7}
+.scene-icon.image{background:#e7f2fa;border-color:#79a6c2}.scene-icon.image:after{height:6px;background:#79a6c2;box-shadow:none;clip-path:polygon(0 100%,38% 28%,58% 62%,80% 0,100% 100%)}
+.scene-icon.archive{background:#f9eee0;border-color:#c09b69}.scene-icon.archive:after{height:7px;width:3px;left:5px;background:#c09b69;box-shadow:none}
+.scene-tree,.scene-tree ul{list-style:none;margin:0;padding:0;min-width:0}
+.scene-tree ul{padding-left:12px;margin-left:9px;border-left:1px solid #d6e2e8}
+.scene-tree li{min-width:0;margin:3px 0}
+.scene-node{min-width:0;display:flex;align-items:flex-start;gap:7px;padding:4px 6px;border-radius:6px;color:#294155}
+.scene-node.changed{background:#eaf7ef}
+.scene-node .scene-name{font:13px/1.45 "Cascadia Code",Consolas,"Courier New",monospace;overflow-wrap:anywhere;min-width:0;flex:1}
+.scene-node.folder-row .scene-name{font-weight:750}
+.scene-node .scene-status{font-size:10px;color:#256d4d;font-weight:750;flex:none;padding-top:2px}
+.scene-meta{font-size:11px;color:#64778a;margin:0 0 3px 29px;line-height:1.5;overflow-wrap:anywhere}
+.scene-preview{margin:3px 5px 7px 29px;padding:7px 9px;border:1px solid #e0e8ee;border-left:3px solid #a5c5d4;background:#f7fafc;border-radius:6px;white-space:pre-wrap;overflow-wrap:anywhere;font:12px/1.55 "Cascadia Code",Consolas,"Courier New",monospace;color:#304e64}
+.after .scene-preview{border-left-color:#67b691;background:#f6fbf7}
+.scene-preview-caption{font-size:10px;line-height:1.4;text-transform:uppercase;letter-spacing:.035em;color:#657b8b;font-weight:700;margin:4px 0 0 29px}
+.scene-empty,.scene-note{font-size:12px!important;color:#5e7284!important;margin:6px 0 0!important;line-height:1.5!important}
+.scene-note{padding-top:7px;border-top:1px solid #e5ebef}
+.scene-removed{margin:8px 0 0;padding:8px 10px;background:#fff5ee;color:#8a4c24;border-radius:6px;font-size:12px;overflow-wrap:anywhere}
+.scene-vars{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:1px;margin:6px 0;background:#dce6ec;border:1px solid #dce6ec;border-radius:7px;overflow:hidden}
+.scene-vars div{padding:7px 8px;background:#f8fafc;font-size:12px;color:#315065;overflow-wrap:anywhere}
+.scene-vars div:nth-child(even){background:white;font-family:Consolas,"Courier New",monospace}
+.scene-view.after .scene-vars div:nth-child(even){background:#edf8f1}
+.scene-unchanged{font-size:12px!important;color:#526d76!important;margin:6px 0 0!important}
+@media(max-width:700px){.scene-body{padding:9px 8px}.scene-header{padding:9px 10px}.scene-tree ul{padding-left:7px;margin-left:6px}.scene-node{padding:4px 3px;gap:5px}.scene-node .scene-name{font-size:12px}.scene-node .scene-status{font-size:10px}.scene-preview{margin-left:22px;margin-right:1px;font-size:12px;padding:6px}.scene-meta,.scene-preview-caption{margin-left:22px}.scene-root{font-size:12px}}
+
 </style>
 </head>
 <body>
 <header><div class="brand"><span class="brandmark">&gt;_</span><div>Academia Sistemas<small>Capítulo 11 · Sistemas operativos</small></div></div><nav class="toplinks"><a id="home" href="../../../../../index.html">Inicio academia</a><a href="#instrucciones">Cómo comenzar</a><a href="https://github.com/mangelmorenomoreno/academia-sistemas">Repositorio</a></nav></header>
 <main class="layout">
-  <section class="hero"><div><div class="kicker">Laboratorio práctico · Windows</div><h1>Domina la línea<br>de comandos.</h1><p>100 actividades paso a paso. Primero aprende cada comando, luego combínalos paso a paso y practica por tu cuenta. Termina automatizando el procesamiento de un sistema completo.</p><div class="actions"><a class="btn" id="download" href="descargas/curso-cmd-100.zip?v=2.2" download>↓ Descargar curso completo</a><button class="btn light" id="resume">Comenzar actividad 001</button></div></div><div class="terminal" aria-label="Ejemplo de evaluación en CMD"><div class="termbar"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span>CMD · Academia Sistemas</span></div><div class="termcontent"><div class="muted">C:\CursoCMD&gt; <span class="cmd">IR 001</span></div><div>Actividad 001 - Carpeta preparada.</div><div class="muted">C:\CursoCMD&gt; <span class="cmd">VERIFICAR 001</span></div><div class="ok">[OK] Actividad 001</div><div>Resultado correcto.</div><div class="muted">Avance: 1 / 100</div><div class="muted">C:\CursoCMD&gt; <span class="cmd">▌</span></div></div></div></section>
+  <section class="hero"><div><div class="kicker">Laboratorio práctico · Windows</div><h1>Domina la línea<br>de comandos.</h1><p>100 actividades paso a paso. Explora los archivos de cada ejemplo, aprende los comandos y observa cómo cambian antes de resolver el reto. Termina automatizando el procesamiento de un sistema completo.</p><div class="actions"><a class="btn" id="download" href="descargas/curso-cmd-100.zip?v=2.3" download>↓ Descargar curso completo</a><button class="btn light" id="resume">Comenzar actividad 001</button></div></div><div class="terminal" aria-label="Ejemplo de evaluación en CMD"><div class="termbar"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span>CMD · Academia Sistemas</span></div><div class="termcontent"><div class="muted">C:\CursoCMD&gt; <span class="cmd">IR 001</span></div><div>Actividad 001 - Carpeta preparada.</div><div class="muted">C:\CursoCMD&gt; <span class="cmd">VERIFICAR 001</span></div><div class="ok">[OK] Actividad 001</div><div>Resultado correcto.</div><div class="muted">Avance: 1 / 100</div><div class="muted">C:\CursoCMD&gt; <span class="cmd">▌</span></div></div></div></section>
   <section class="progress-wrap" aria-label="Progreso del curso"><div><strong id="progressNumber">0 / 100</strong><small>Actividades aprobadas</small></div><div class="progress-track"><div class="bar" role="progressbar" aria-label="Avance validado" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span id="progressBar"></span></div><div class="progress-text" id="progressLabel">Importa el informe del verificador para registrar tu avance.</div></div><button class="btn outline" id="import">Importar progreso</button><input type="file" id="progressFile" accept=".json,application/json"></section>
   <div class="workspace"><button class="mobile-nav" id="mobileToggle" aria-expanded="false">☰ Ver las 100 actividades</button><aside class="sidebar" id="sidebar" aria-label="Índice del curso"><div class="side-head"><h2>Ruta de aprendizaje</h2><div class="search"><input id="search" type="search" placeholder="Buscar comando o actividad" aria-label="Buscar comando o actividad"></div><div class="filter" aria-label="Filtrar actividades"><button data-filter="all" class="active" aria-pressed="true">Todas</button><button data-filter="pending" aria-pressed="false">Pendientes</button><button data-filter="passed" aria-pressed="false">Aprobadas</button></div></div><div class="sidelist" id="sidelist"></div></aside>
   <section class="mainpanel"><article class="article" id="activity" aria-live="polite"></article><div class="navigation"><button id="previous" class="btn outline">← Anterior</button><span class="navcount" id="position"></span><button id="next" class="btn">Siguiente →</button></div></section></div>
-  <section id="instrucciones" class="how"><h2>Cómo comenzar en Windows</h2><ol><li id="downloadStep">Descarga el paquete único y descomprímelo en una carpeta normal de tu equipo. No trabajes desde el visor del ZIP.</li><li>Abre <code>INICIAR.bat</code>. Prepara las actividades y abre este curso junto a una consola de Windows. No necesitas clonar GitHub ni instalar dependencias.</li><li>En CMD escribe <code>IR 003</code> para abrir la actividad 003 (cambia el número para elegir otra). <strong>IR y VERIFICAR son ayudas de este curso</strong>, no comandos de Windows. IR únicamente cambia de carpeta: no resuelve el ejercicio.</li><li>Lee cada comando por separado: situación inicial, comando, explicación y resultado. Cuando corresponda, revisa cómo se combinan en un ejemplo completo. Después realiza tu reto con los archivos preparados.</li><li>Ejecuta <code>VERIFICAR 001</code> (cambiando el número) en esa consola. Ejecuta <code>VERIFICAR</code> para evaluar todas. El informe <code>progreso.json</code> se actualiza en la carpeta del curso: impórtalo arriba para visualizar los resultados.</li><li>Los ejercicios 001–090 tienen carpetas independientes; 091–100 comparten el proyecto. Puedes reabrir <code>INICIAR.bat</code> sin perder tu trabajo.</li></ol><div class="learning-note"><strong>¿Ya habías descargado la versión anterior?</strong> Descarga el ZIP actualizado y extrae sus archivos sobre la carpeta del curso que ya tienes. Conserva la carpeta <code>trabajo</code> y <code>progreso.json</code> para no perder tu avance. Vuelve a abrir <code>INICIAR.bat</code> para utilizar IR.</div><p style="margin-bottom:0;font-size:13px;color:var(--muted)">La evaluación revisa resultados y archivos, no el historial de comandos. No ejecuta scripts creados por el estudiante. Trabaja solamente dentro de las carpetas del curso.</p></section>
+  <section id="instrucciones" class="how"><h2>Cómo comenzar en Windows</h2><ol><li id="downloadStep">Descarga el paquete único y descomprímelo en una carpeta normal de tu equipo. No trabajes desde el visor del ZIP.</li><li>Abre <code>INICIAR.bat</code>. Prepara las actividades y abre este curso junto a una consola de Windows. No necesitas clonar GitHub ni instalar dependencias.</li><li>En CMD escribe <code>IR 003</code> para abrir la actividad 003 (cambia el número para elegir otra). <strong>IR y VERIFICAR son ayudas de este curso</strong>, no comandos de Windows. IR únicamente cambia de carpeta: no resuelve el ejercicio.</li><li>Observa el contenido inicial de las carpetas y los archivos de ejemplo; lee el comando y compara el resultado con el estado posterior. Cuando corresponda, aprende también cómo se combinan. Después realiza tu reto con los archivos preparados.</li><li>Ejecuta <code>VERIFICAR 001</code> (cambiando el número) en esa consola. Ejecuta <code>VERIFICAR</code> para evaluar todas. El informe <code>progreso.json</code> se actualiza en la carpeta del curso: impórtalo arriba para visualizar los resultados.</li><li>Los ejercicios 001–090 tienen carpetas independientes; 091–100 comparten el proyecto. Puedes reabrir <code>INICIAR.bat</code> sin perder tu trabajo.</li></ol><div class="learning-note"><strong>¿Ya habías descargado la versión anterior?</strong> Descarga el ZIP actualizado y extrae sus archivos sobre la carpeta del curso que ya tienes. Conserva la carpeta <code>trabajo</code> y <code>progreso.json</code> para no perder tu avance. Vuelve a abrir <code>INICIAR.bat</code> para utilizar IR.</div><p style="margin-bottom:0;font-size:13px;color:var(--muted)">La evaluación revisa resultados y archivos, no el historial de comandos. No ejecuta scripts creados por el estudiante. Trabaja solamente dentro de las carpetas del curso.</p></section>
 </main>
 <footer>Academia Sistemas · Comprender desde el origen, construir con criterio. · <a href="https://learn.microsoft.com/es-es/windows-server/administration/windows-commands/windows-commands">Referencia de comandos Windows</a></footer>
 <div id="message" class="hide" role="status"></div>
 <script src="contenido-v21.js"></script>
 <script src="combinaciones-v22.js"></script>
+<script src="escenarios-v23.js"></script>
 <script>
 (function(){
 'use strict';
 const {activities,stages,version}=window.CMD_CURSO_DATA;
 const combinations=window.CMD_COMBINACIONES||{};
+const scenarios=window.CMD_ESCENARIOS||{refs:{},individual:{},combined:{}};
 const $=id=>document.getElementById(id), num=id=>String(id).padStart(3,'0'), key='academia-cmd-100-v2';
 const escape=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const state={selected:1,progress:{},filter:'all',query:'',expanded:new Set([0])};
@@ -95,20 +136,74 @@ async function copyText(value){try{await navigator.clipboard.writeText(value);to
 function updateProgress(){const count=activities.filter(a=>isPassed(a.id)).length;$('progressNumber').textContent=count+' / 100';$('progressBar').style.width=count+'%';$('progressBar').parentElement.setAttribute('aria-valuenow',String(count));$('progressLabel').textContent=count===100?'¡Curso completado!':count?count+' aprobadas · '+(100-count)+' pendientes':'Importa el informe del verificador para registrar tu avance.';const first=activities.find(a=>!isPassed(a.id));$('resume').textContent=count===100?'Repasar el curso':(count?'Continuar actividad ':'Comenzar actividad ')+num(first?.id||1)}
 function matches(a){const q=state.query.trim().toLocaleLowerCase('es');const hay=[num(a.id),a.title,a.goal,...a.commands.map(c=>c.name+' '+c.syntax)].join(' ').toLocaleLowerCase('es');return (!q||hay.includes(q))&&(state.filter==='all'||(state.filter==='passed'?isPassed(a.id):!isPassed(a.id)))}
 function renderSide(){let html='';let any=false;stages.forEach((stage,i)=>{const items=activities.filter(a=>a.stage===i&&matches(a));if(!items.length)return;any=true;const n=activities.filter(a=>a.stage===i&&isPassed(a.id)).length;const opened=!!state.query.trim()||state.filter!=='all'||state.expanded.has(i);html+='<section class="module"><button class="modbutton" data-stage="'+i+'" aria-expanded="'+opened+'"><span class="num">'+num(i+1).slice(1)+'</span><span>'+escape(stage.title)+'</span><span class="count">'+n+'/10</span><span class="chevron">▼</span></button><ul class="activity-list" '+(opened?'':'hidden')+'>';items.forEach(a=>{html+='<li><button class="activity-link '+(state.selected===a.id?'active':'')+'" data-id="'+a.id+'" '+(state.selected===a.id?'aria-current="step"':'')+'><span class="number">'+num(a.id)+'</span><span>'+escape(a.title)+'</span><span class="status '+(isPassed(a.id)?'':'wait')+'">'+(isPassed(a.id)?'✓':'○')+'</span></button></li>'});html+='</ul></section>'});$('sidelist').innerHTML=any?html:'<div class="empty">No hay actividades que coincidan.</div>'}
+
+function sceneTree(scene){
+ const root={children:new Map()}, nodes=new Map();
+ (scene.entries||[]).forEach(([path,content,meta])=>{
+   let parent=root,parts=path.split('/').filter(Boolean),folder=path.endsWith('/');
+   parts.forEach((name,i)=>{
+     const isFolder=i<parts.length-1||folder,key=parts.slice(0,i+1).join('/')+(isFolder?'/':'');
+     if(!parent.children.has(key)){const node={key,name,folder:isFolder,children:new Map()};parent.children.set(key,node);nodes.set(key,node)}
+     parent=parent.children.get(key);
+     if(i===parts.length-1){parent.content=content;parent.meta=meta}
+   });
+ });
+ return {root,nodes};
+}
+function renderScene(scene,phase,prior){
+ if(!scene)return '';
+ const after=phase==='after',rootName=scene.root||'Carpeta de ejemplo',sameRoot=after&&prior&&(prior.root||'Carpeta de ejemplo')===rootName;
+ const t=sceneTree(scene),old=sameRoot?sceneTree(prior).nodes:new Map();
+ const icon=kind=>'<span class="scene-icon '+kind+'" aria-hidden="true"></span>';
+ const nodeKind=n=>n.folder?(n.name.toLowerCase().endsWith('.zip')?'archive':'folder'):/\.(png|jpe?g|gif|bmp|webp)$/i.test(n.name)?'image':/\.zip$/i.test(n.name)?'archive':'file';
+ const renderNodes=(children,isRoot=false)=>{
+   if(!children.size)return '';
+   let h='<ul'+(isRoot?' class="scene-tree"':'')+'>';
+   children.forEach(n=>{
+      const previous=old.get(n.key),added=sameRoot&&!previous,changed=sameRoot&&previous&&(n.content!==previous.content||n.meta!==previous.meta);
+      const status=added?(n.folder?'Añadido':'Nuevo aquí'):changed?'Modificado':'';
+      h+='<li><div class="scene-node '+(n.folder?'folder-row ':'')+(status?'changed':'')+'">'+icon(nodeKind(n))+'<span class="scene-name">'+escape(n.name)+'</span>'+(status?'<span class="scene-status">'+status+'</span>':'')+'</div>';
+      if(n.meta)h+='<div class="scene-meta">'+escape(n.meta)+'</div>';
+      // Show the before contents, and reveal after contents only when changed or the viewpoint has changed.
+      if(typeof n.content==='string'&&(!sameRoot||added||changed))h+='<div class="scene-preview-caption">Contenido</div><pre class="scene-preview"><code>'+escape(n.content)+'</code></pre>';
+      h+=renderNodes(n.children)+'</li>';
+   });
+   return h+'</ul>';
+ };
+ let h='<div class="scene-view '+(after?'after':'before')+'" aria-label="'+(after?'Estado después del ejemplo':'Estado inicial del ejemplo')+'"><div class="scene-header"><span>'+(after?'Después · así queda':'Antes · archivos y datos')+'</span><span>Ejemplo ilustrativo</span></div><div class="scene-body">';
+ if(t.nodes.size||!scene.vars||!scene.vars.length){
+    h+='<div class="scene-root">'+icon('folder')+escape(rootName)+'</div>';
+    h+=t.nodes.size?renderNodes(t.root.children,true):'<p class="scene-empty">No hay archivos del ejemplo en esta carpeta.</p>';
+ }
+ if(scene.vars?.length){h+='<div class="scene-vars" aria-label="Valores del ejemplo">';scene.vars.forEach(([name,value])=>{h+='<div>'+escape(name)+'</div><div>'+escape(value)+'</div>'});h+='</div>'}
+ if(sameRoot){const removed=[...old.keys()].filter(k=>!t.nodes.has(k)).filter((k,_,arr)=>!arr.some(other=>other!==k&&other.endsWith('/')&&k.startsWith(other)));
+   if(removed.length)h+='<div class="scene-removed"><strong>Ya no está en esa ubicación:</strong> '+removed.map(k=>'<code>'+escape(k.replaceAll('/','\\'))+'</code>').join(', ')+'</div>';
+ }
+ if(scene.note)h+='<p class="scene-note">'+escape(scene.note)+'</p>';
+ return h+'</div></div>';
+}
+function sceneBefore(view){return view?renderScene(view.before,'before'):''}
+function sceneAfter(view){
+ if(!view)return '';
+ if(view.after)return renderScene(view.after,'after',view.before);
+ return view.before?.entries?.length?'<p class="scene-unchanged">Los archivos del ejemplo permanecen sin cambios.</p>':'';
+}
+
 function renderActivity(){
- const a=activities[state.selected-1],combo=combinations[a.id],s=stages[a.stage],r=getResult(a.id),ir='IR '+num(a.id),path='cd /d "%CMD_CURSO%trabajo\\'+a.folder+'"',verify='VERIFICAR '+num(a.id);
+ const a=activities[state.selected-1],combo=combinations[a.id],comboView=scenarios.combined[a.id],s=stages[a.stage],r=getResult(a.id),ir='IR '+num(a.id),path='cd /d "%CMD_CURSO%trabajo\\'+a.folder+'"',verify='VERIFICAR '+num(a.id);
  let html='<div class="breadcrumb">Nivel '+(a.stage+1)+' de 10 · '+escape(s.title)+'</div><div class="levelrow"><span class="tag teal">Actividad '+num(a.id)+'</span><span class="tag">'+escape(s.level)+'</span><span class="tag '+(r?.passed?'ok':'pending')+'">'+(r?.passed?'✓ Aprobada':'Pendiente')+'</span></div><h2>'+escape(a.title)+'</h2>';
  html+='<section class="quickstart"><div class="label">1. Abre esta actividad en CMD</div><div class="cmdline"><code>'+ir+'</code><button class="copy" data-copy="ir">Copiar</button></div><p class="hint">IR solo cambia a la carpeta del ejercicio. Si ya estás allí, no necesitas repetirlo.</p>';
  if(a.stage===9)html+='<p class="hint">Las actividades 091–100 usan la misma carpeta del proyecto.</p>';
  html+='<details class="fallback"><summary>¿IR no funciona?</summary><p>Usa la consola que abre INICIAR.bat del ZIP actualizado. Si todavía tienes la edición anterior, usa esta ruta como alternativa:</p><div class="cmdline"><code>'+escape(path)+'</code><button class="copy" data-copy="path">Copiar</button></div><p>Si descargaste el ZIP antes de esta mejora, puedes actualizarlo sin perder los archivos de trabajo.</p></details></section>';
- html+='<div class="lessonhead"><h3>2. Aprende cada comando</h3><p>Primero estudia los comandos por separado: situación inicial, qué hace cada uno y su resultado. Los ejemplos usan otros archivos, no los del reto.</p><button class="copy skip-to-task" data-jump="task">Ir al reto</button></div>';
- a.commands.forEach(c=>{
-   html+='<section class="guide"><h4>'+escape(c.short||c.name)+'</h4><p class="example-situation"><strong>Situación inicial:</strong> '+escape(c.before||'Ejemplo de práctica independiente.')+'</p><div class="exampletitle">Comando del ejemplo</div><pre class="example"><code>'+escape(c.example)+'</code></pre><p class="example-action"><strong>¿Qué hace?</strong> '+escape(c.action||c.explanation)+'</p><div class="result-box"><div class="result-title">✓ '+escape(c.resultLabel||'Resultado esperado')+'</div><pre><code>'+escape(c.result||'Consulta el resultado de la operación.')+'</code></pre></div><details class="option-details"><summary>Más opciones del comando</summary><div class="syntax">'+escape(c.syntax)+'</div><p>'+escape(c.explanation)+'</p></details></section>';
+ html+='<div class="lessonhead"><h3>2. Aprende cada comando</h3><p>Mira qué contiene cada carpeta de ejemplo, lee el comando y observa su resultado. Estos archivos son ilustrativos, no los del reto.</p><button class="copy skip-to-task" data-jump="task">Ir al reto</button></div>';
+ a.commands.forEach((c,i)=>{
+   const view=scenarios.individual[scenarios.refs[a.id]?.[i]];
+   html+='<section class="guide"><h4>'+escape(c.short||c.name)+'</h4><p class="example-situation"><strong>Situación inicial:</strong> '+escape(c.before||'Ejemplo de práctica independiente.')+'</p>'+sceneBefore(view)+'<div class="exampletitle">Comando del ejemplo</div><pre class="example"><code>'+escape(c.example)+'</code></pre><p class="example-action"><strong>¿Qué hace?</strong> '+escape(c.action||c.explanation)+'</p><div class="result-box"><div class="result-title">✓ '+escape(c.resultLabel||'Resultado esperado')+'</div><pre><code>'+escape(c.result||'Consulta el resultado de la operación.')+'</code></pre></div>'+sceneAfter(view)+'<details class="option-details"><summary>Más opciones del comando</summary><div class="syntax">'+escape(c.syntax)+'</div><p>'+escape(c.explanation)+'</p></details></section>';
  });
  if(combo){
-   html+='<section class="combine-section" aria-labelledby="combine-title"><h3 id="combine-title">3. Combina los comandos</h3><p class="combine-intro">Ahora reúne lo aprendido en un ejemplo distinto de tu reto. Lee las partes en orden: los operadores y fragmentos no se ejecutan solos.</p><h4>'+escape(combo.title)+'</h4><p class="combine-situation"><strong>Situación inicial:</strong> '+escape(combo.before)+'</p><ol class="combine-steps">';
+   html+='<section class="combine-section" aria-labelledby="combine-title"><h3 id="combine-title">3. Combina los comandos</h3><p class="combine-intro">Ahora reúne lo aprendido en un ejemplo distinto de tu reto. Lee las partes en orden: los operadores y fragmentos no se ejecutan solos.</p><h4>'+escape(combo.title)+'</h4><p class="combine-situation"><strong>Situación inicial:</strong> '+escape(combo.before)+'</p>'+sceneBefore(comboView)+'<ol class="combine-steps">';
    combo.steps.forEach(step=>{html+='<li><div><code>'+escape(step.part)+'</code><p>'+escape(step.effect)+'</p></div></li>'});
-   html+='</ol><div class="exampletitle">Ejemplo completo · '+(combo.mode==='BAT'?'archivo .bat':'CMD')+'</div><p class="combine-mode">'+(combo.mode==='BAT'?'Este es el contenido de un archivo BAT, no instrucciones para pegar directamente en CMD.':'Si hay varias líneas, ejecútalas una a una. Este ejemplo supone que tienes los archivos indicados arriba.')+'</p><pre class="example"><code>'+escape(combo.command)+'</code></pre><p class="combine-explain"><strong>¿Cómo funcionan juntos?</strong> '+escape(combo.why)+'</p><div class="result-box"><div class="result-title">✓ Resultado final del ejemplo</div><pre><code>'+escape(combo.result)+'</code></pre></div></section>';
+   html+='</ol><div class="exampletitle">Ejemplo completo · '+(combo.mode==='BAT'?'archivo .bat':'CMD')+'</div><p class="combine-mode">'+(combo.mode==='BAT'?'Este es el contenido de un archivo BAT, no instrucciones para pegar directamente en CMD.':'Si hay varias líneas, ejecútalas una a una. Este ejemplo supone que tienes los archivos indicados arriba.')+'</p><pre class="example"><code>'+escape(combo.command)+'</code></pre><p class="combine-explain"><strong>¿Cómo funcionan juntos?</strong> '+escape(combo.why)+'</p><div class="result-box"><div class="result-title">✓ Resultado final del ejemplo</div><pre><code>'+escape(combo.result)+'</code></pre></div>'+sceneAfter(comboView)+'</section>';
  }
  html+='<section class="taskbox" id="task"><h3>'+(combo?'4':'3')+'. Tu reto</h3><p class="objective">'+escape(a.goal)+'</p>';
  if(a.contents.length){html+='<h4 class="section-title">Archivos preparados para tu reto</h4><div class="materials">';a.contents.slice(0,9).forEach(n=>html+='<span class="filechip">'+escape(n.replaceAll('/','\\'))+'</span>');if(a.contents.length>9)html+='<span class="filechip">+'+(a.contents.length-9)+' archivos</span>';html+='</div>'}
