@@ -15,6 +15,10 @@ Antes de escribir código hay que comprender qué es la información, cómo se r
 
 ![Ruta visual del aprendizaje](recursos/editorial/ruta.svg)
 
+## Laboratorio práctico: CMD de Windows
+
+**100 actividades** desde comandos individuales hasta automatización y un proyecto integrador de 160 archivos. [Abrir curso web](https://mangelmorenomoreno.github.io/academia-sistemas/modulos/11-sistemas-operativos/laboratorios/01-cmd-archivos/curso-100/index.html) · [Descargar paquete completo](modulos/11-sistemas-operativos/laboratorios/01-cmd-archivos/curso-100/descargas/curso-cmd-100.zip) · [Ver temario](modulos/11-sistemas-operativos/laboratorios/01-cmd-archivos/curso-100/TEMARIO.md).
+
 ## Cómo utilizar este libro
 
 | Material | Propósito |

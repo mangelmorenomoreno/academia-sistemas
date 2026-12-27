@@ -10,7 +10,11 @@
 
 | Laboratorio | Contenido | Evaluación |
 |---|---|---|
-| [11.01 · CMD: procesamiento masivo de archivos](01-cmd-archivos/README.md) | 160 archivos sintéticos; búsqueda, respaldo, clasificación, reemplazo, renombrado y reportes | Verificador local, 10 puntos / 100 |
+| [11.01 · CMD: 100 actividades prácticas](01-cmd-archivos/curso-100/README.md) | Desde comandos básicos hasta automatización; 308 archivos, incluido proyecto de 160 | Verificador local, 100 actividades / 100 puntos |
+
+[**Abrir curso web**](https://mangelmorenomoreno.github.io/academia-sistemas/modulos/11-sistemas-operativos/laboratorios/01-cmd-archivos/curso-100/index.html) · [Descargar ZIP completo](01-cmd-archivos/curso-100/descargas/curso-cmd-100.zip) · [Ver temario de las 100 actividades](01-cmd-archivos/curso-100/TEMARIO.md)
+
+[Práctica original de 10 puntos](01-cmd-archivos/README.md) (se conserva para quienes ya la iniciaron).
 
 > [!NOTE]
 > Los demás laboratorios del capítulo se incorporarán al avanzar en el programa.

@@ -18,6 +18,10 @@
 - archivos
 - permisos y planificación
 
+## Laboratorio de CMD disponible
+
+[Curso web de 100 actividades](https://mangelmorenomoreno.github.io/academia-sistemas/modulos/11-sistemas-operativos/laboratorios/01-cmd-archivos/curso-100/index.html) · [Descargar paquete para Windows](laboratorios/01-cmd-archivos/curso-100/descargas/curso-cmd-100.zip). La ruta de prácticas de Windows está disponible aunque el resto del capítulo sigue planificado.
+
 ## Biblioteca del capítulo
 
 | Sección | Contenido |

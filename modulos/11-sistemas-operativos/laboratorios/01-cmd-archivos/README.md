@@ -2,6 +2,9 @@
 
 [← Laboratorios de sistemas operativos](../README.md) · [Capítulo 11](../../README.md)
 
+> [!TIP]
+> **Nueva edición ampliada:** [curso interactivo de 100 actividades](https://mangelmorenomoreno.github.io/academia-sistemas/modulos/11-sistemas-operativos/laboratorios/01-cmd-archivos/curso-100/index.html) · [descargar el paquete completo](curso-100/descargas/curso-cmd-100.zip) · [temario](curso-100/TEMARIO.md). Esta edición original de 10 puntos se conserva para no interrumpir prácticas ya iniciadas.
+
 ## Objetivo
 
 Actúa como responsable de soporte de un sistema. Te entregaron registros, logs, lotes de pedidos y archivos temporales mezclados en una carpeta. Debes inventariarlos, inspeccionarlos, respaldarlos, clasificarlos por contenido, modificar los datos, renombrarlos y elaborar un reporte final usando **CMD de Windows**. La actividad se corrige automáticamente por resultados, no por los comandos específicos que elijas.
